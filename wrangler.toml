@@ -1,0 +1,9 @@
+name = "discord-mcp-worker"
+main = "src/index.ts"
+compatibility_date = "2026-06-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+DISCORD_GUILD_ID = "1587585823316906146"
+DEFAULT_CHANNEL_ID = "1587585824361414698"
+# ALLOWED_CHANNEL_IDS = "123456789012345678,234567890123456789"
